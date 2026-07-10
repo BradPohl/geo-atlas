@@ -18,10 +18,11 @@ graph_attr = {
 }
 
 with Diagram(
-    "assets/images/Architecture Overview",
+    "Architecture Overview",
     show=False,
     direction="LR",
-    graph_attr=graph_attr
+    graph_attr=graph_attr,
+    filename='assets/images/architecture_overview'
 ):
 
     repo = Github("Repo")
