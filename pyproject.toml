@@ -9,3 +9,11 @@ dependencies = [
     "geopandas>=1.1.4",
     "requests>=2.34.2",
 ]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.1",
+    "notebook>=7.6.2",
+    "pandas>=3.0.3",
+]
