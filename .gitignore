@@ -10,3 +10,6 @@ wheels/
 .venv
 
 secrets/
+
+# Raw downloaded data (large, reproducible via scripts/)
+data/
